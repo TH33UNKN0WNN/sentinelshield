@@ -1,0 +1,27 @@
+{"time": "2026-11-03T16:43:50", "ip": "127.0.0.1", "category": "Traversal", "action": "BLOCKED", "payload": "/search q=../../etc/passwd  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36  "}
+{"time": "2026-11-20T18:25:41", "ip": "127.0.0.1", "category": "SQLi", "action": "BLOCKED", "payload": "/search q=1 UNION SELECT x  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.146.0 Chrome/150.0.7871.250 Electron/43.8.6 Safari/537.36  "}
+{"time": "2026-11-20T18:26:17", "ip": "127.0.0.1", "category": "XSS", "action": "BLOCKED", "payload": "/search q=<script>alert(1)</script>  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.146.0 Chrome/150.0.7871.250 Electron/43.8.6 Safari/537.36  "}
+{"time": "2026-11-20T18:26:21", "ip": "127.0.0.1", "category": "XSS", "action": "BLOCKED", "payload": "/search q=<script>alert(1)</script>  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.146.0 Chrome/150.0.7871.250 Electron/43.8.6 Safari/537.36  "}
+{"time": "2026-11-20T18:26:23", "ip": "127.0.0.1", "category": "XSS", "action": "BLOCKED", "payload": "/search q=<script>alert(1)</script>  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.146.0 Chrome/150.0.7871.250 Electron/43.8.6 Safari/537.36  "}
+{"time": "2026-11-21T13:48:23", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-21T13:48:23", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-21T13:48:23", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-21T13:48:23", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-21T13:48:23", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-21T13:48:23", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-21T13:48:32", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-21T13:50:27", "ip": "127.0.0.1", "category": "SQLi", "action": "BLOCKED", "payload": "/search q=1 UNION SELECT x  Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.146.0 Chrome/150.0.7871.250 Electron/43.8.6 Safari/537.36  "}
+{"time": "2026-11-30T17:57:18", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-30T17:57:18", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-30T17:57:18", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-30T17:57:18", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-30T17:57:18", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-30T17:57:18", "ip": "127.0.0.1", "category": "RateLimit", "action": "BLOCKED", "payload": "/"}
+{"time": "2026-11-30T18:04:04", "ip": "127.0.0.1", "category": "SQLi", "action": "BLOCKED", "payload": "/search q=1 UNION SELECT NULL  Python-urllib/3.14  "}
+{"time": "2026-11-30T18:04:11", "ip": "127.0.0.1", "category": "SQLi", "action": "BLOCKED", "payload": "/search q=1'--  Python-urllib/3.14  "}
+{"time": "2026-11-30T18:04:18", "ip": "127.0.0.1", "category": "XSS", "action": "BLOCKED", "payload": "/search q=<script>alert(1)</script>  Python-urllib/3.14  "}
+{"time": "2026-11-30T18:04:25", "ip": "127.0.0.1", "category": "XSS", "action": "BLOCKED", "payload": "/search q=<img src=x onerror=alert(1)>  Python-urllib/3.14  "}
+{"time": "2026-11-30T18:04:32", "ip": "127.0.0.1", "category": "Traversal", "action": "BLOCKED", "payload": "/search q=../../etc/passwd  Python-urllib/3.14  "}
+{"time": "2026-11-30T18:04:39", "ip": "127.0.0.1", "category": "LFI", "action": "BLOCKED", "payload": "/search q=file:///etc/passwd  Python-urllib/3.14  "}
+{"time": "2026-11-30T18:04:53", "ip": "127.0.0.1", "category": "XSS", "action": "BLOCKED", "payload": "/search q=<script>  Python-urllib/3.14  "}
+{"time": "2026-11-30T18:05:00", "ip": "127.0.0.1", "category": "SQLi", "action": "BLOCKED", "payload": "/search q=UnIoN SeLeCt NULL  Python-urllib/3.14  "}
